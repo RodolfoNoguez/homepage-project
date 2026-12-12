@@ -321,7 +321,7 @@ a{
     }
     
     .notecard-content {
-        height: 13rem; /* scaled down from 15rem */
+        height: 17rem; /* scaled down from 15rem */
     }
     .project-container{
         gap: 2rem;
@@ -359,6 +359,13 @@ a{
         padding: 2rem;
         padding-right: 0rem;
         padding-left: 3rem;
+    }
+    .project-title{
+        font-size: 2rem;
+    }
+    .github-notecard {
+        padding-right: 1rem;
+        padding-left: 0.5rem;
     }
 
 }
