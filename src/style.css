@@ -367,6 +367,9 @@ a{
         padding-right: 1rem;
         padding-left: 0.5rem;
     }
+    .description {
+        padding-right: .5rem;
+    }
 
 }
   
